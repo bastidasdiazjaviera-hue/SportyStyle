@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SportyStyle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>SportyStyle</h1>
+
+<button onclick="login()">Iniciar Sesión</button>
+<button onclick="logout()">Cerrar Sesión</button>
+
+<p id="usuario"></p>
+</header>
+
+<section>
+
+<h2>Productos</h2>
+
+<div class="productos">
+
+<div class="producto">
+<img src="images/polera.jpg">
+<h3>Polera Deportiva</h3>
+<p>Ideal para entrenar.</p>
+<p>$15000</p>
+<button onclick="agregar('Camiseta Deportiva',15000)">Agregar al carrito</button>
+</div>
+
+<div class="producto">
+<img src="images/pantalon.jpg">
+<h3>Pantalón Deportivo</h3>
+<p>Comodidad total.</p>
+<p>$25000</p>
+<button onclick="agregar('Pantalón Deportivo',25000)">Agregar al carrito</button>
+</div>
+
+<div class="producto">
+<img src="images/botella.jpg">
+<h3>Botella Sport</h3>
+<p>Accesorio esencial.</p>
+<p>$10000</p>
+<button onclick="agregar('Botella Sport',10000)">Agregar al carrito</button>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Carrito</h2>
+<div id="carrito"></div>
+</section>
+
+<section>
+<h2>Finalizar Compra</h2>
+
+<form onsubmit="comprar(event)">
+<input type="text" id="nombre" placeholder="Nombre completo" required>
+<input type="text" id="direccion" placeholder="Dirección" required>
+<input type="email" id="correo" placeholder="Correo" required>
+<input type="text" id="telefono" placeholder="Teléfono" required>
+
+<button type="submit">Comprar</button>
+</form>
+</section>
+
+<script src="https://cdn.auth0.com/js/auth0-spa-js/2.0/auth0-spa-js.production.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
